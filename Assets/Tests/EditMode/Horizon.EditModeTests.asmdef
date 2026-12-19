@@ -1,0 +1,7 @@
+{
+  "name": "Horizon.EditModeTests",
+  "rootNamespace": "ProjectHorizon.Tests",
+  "references": ["Horizon.Core"],
+  "includePlatforms": ["Editor"],
+  "optionalUnityReferences": ["TestAssemblies"]
+}

@@ -1,0 +1,5 @@
+{
+  "name": "Horizon.Core",
+  "rootNamespace": "ProjectHorizon",
+  "autoReferenced": true
+}
